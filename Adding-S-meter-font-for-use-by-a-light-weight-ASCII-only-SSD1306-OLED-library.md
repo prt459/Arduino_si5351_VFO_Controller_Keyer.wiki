@@ -3,10 +3,9 @@ The conventional OLED libraries (eg the Adafruit library at https://github.com/a
 # The solution
 I created a 10x15 font for the SSD1306Ascii library.  My s-meter font contains just the basic S-meter characters only, allowing you to draw an S-meter on a 128x64 OLED display when using the SSD1306Ascii library.  
 # Installing the s-meter font
-Download the s-meter font header filer (.h) and move it t the libraries\SSD1306Ascii\src\fonts folder.
+Download the s-meter font header filer (.h) and move it to the **libraries\SSD1306Ascii\src\fonts** folder.
 
-Edit the file SSD1306Ascii_fonts.h, and add in
-#include "s-meter10x15.h"
+Edit the file SSD1306Ascii_fonts.h, and add in **#include "s-meter10x15.h"**
 
-The font can now be selected using the library's setFont() function.  The characters have ordinal values 1 to 8.  To an s-meter character to the OLED use oled.print((char)n);  where n is 1 to 8 inclusive.  
+The font can now be selected using the library's **setFont()** function.  The characters have ordinal values 1 to 8.  To an s-meter character to the OLED use **oled.print((char)n);**  where n is 1 to 8 inclusive.  
    
