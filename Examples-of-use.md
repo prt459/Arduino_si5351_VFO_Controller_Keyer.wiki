@@ -4,5 +4,7 @@
 
 # CW transmitter
 
+# CW beacon
+
 # Signal generator 
 
