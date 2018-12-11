@@ -1,7 +1,7 @@
 # The problem
 The conventional OLED libraries (eg the Adafruit library at https://github.com/adafruit/Adafruit_SSD1306 ) do great looking fonts and graphics but are way too big (in memory terms) to be used by a Nano.  The only option is to use a light-weight ASCII-only OLED library.  I used the SSD1306Ascii library by Bill Greiman (https://github.com/greiman/SSD1306Ascii).  But if you do this, you have no way of drawing an S-meter.     
 # The solution
-I created a 10x15 font for the SSD1306Ascii library.  My s-meter font contains just the basic S-meter characters only, allowing you to draw an S-meter on a 128x64 OLED display when using the SSD1306Ascii library.  
+I created a 10x15 font for the SSD1306Ascii library (https://github.com/prt459/Arduino_si5351_VFO_Controller_Keyer/blob/master/s_meter_font.h).  My s-meter font contains just the basic S-meter characters only, allowing you to draw an S-meter on a 128x64 OLED display when using the SSD1306Ascii library.  
 # Installing the s-meter font
 Download the s-meter font header filer (.h) and move it to the **libraries\SSD1306Ascii\src\fonts** folder.
 
