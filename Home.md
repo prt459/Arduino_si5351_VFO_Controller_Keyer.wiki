@@ -5,6 +5,17 @@ Try this script if you want a fairly complete si5351 PLL VFO, any number of VFOs
 
 I have a psychological aversion to menus.  Therefore there are none ... all functions are associated with physical (short and long-push) pushbuttons.  It also means that some things that you might expect to be configurable (such as the CW memory messages) are hard-coded.  I do this for simplicity and to ensure I can cram all the features I like into the Nano's small memory.  
 
+#Warning, code changes ahead
+This script is not parameterized. You will have to change it to get it to do anything useful. It will run up on a Raduino but to use it in a project you will have to set project specific parameters.  These are obvious things like your IF, exact BFO frequencies, but also analogRead values ito make multiplexed pushbuttons work.   It is offered as a base for your further customisation. 
+
+If you take your copy forward for your particular project it will save you lots of time.  A number of radio makers have done this with success.
+
+#Support
+I answer all email enquiries and will support you to get it working. But I won't debug your modified code.
+
+#Bugs and Updates
+Updates will be uploaded from time to time. If you want to take a newer version you will need to re-apply your customisations. 
+
 # Hardware
 The script is designed to target an Arduino Nano, I2C connected si5351, and a 7044 LCD or I2C connected OLED,  wired as per Ashar Farhan's Raduino module.  The script will come up with just these parts present, and will generate a VFO at signal frequency plus the Intermediate Frequency.  Add an encoder and you can tune the VFO. Add pushbuttons and you get access to the 10 VFOs.  Add a paddle socket and you have a CW keyer and keyed carrier generator.  And so on.  
 # Support for HFSignals' BiTx?
