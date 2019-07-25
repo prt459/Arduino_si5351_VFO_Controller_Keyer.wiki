@@ -12,7 +12,7 @@ If you take your copy forward for your particular project it will save you lots 
 
 # Hardware
 The script is designed to target an Arduino Nano, I2C connected si5351, and a 7044 LCD or I2C connected OLED,  wired as per Ashar Farhan's Raduino module.  The script will come up with just these parts present, and will generate a VFO at signal frequency plus the Intermediate Frequency.  Add an encoder and you can tune the VFO. Add pushbuttons and you get access to the 10 VFOs.  Add a paddle socket and you have a CW keyer and keyed carrier generator.  And so on.  
-# Support for HFSignals' BiTx?
+# Support for HFSignals' BiTx and uBiTx?
 Although the code targets the Raduino module, it is not designed to run a VU2ESE BiTx40 or uBiTx.  You could easily use it to drive a BiTx40, but not a uBiTx, which is not a single conversion architecture.  
 # Origins
 Since 2017, I've been building a series of homebrew SSB/CW transceivers and receivers, and I have standardised on the Arduino Nano and si5351 PLL.  The script derived from several that were popular at the time, but has been extensively customised to suit my homebrewing abilities and interests.  
