@@ -5,7 +5,7 @@ Try this script if you want a fairly complete si5351 PLL VFO, any number of VFOs
 
 I have a psychological aversion to menus.  Therefore there are none ... all functions are associated with physical (short and long-push) pushbuttons.  It also means that some things that you might expect to be configurable (such as the CW memory messages) are hard-coded.  I do this for simplicity and to ensure I can cram all the features I like into the Nano's small memory.  
 
-#Warning, code changes ahead
+# Warning, code changes ahead
 This script is not parameterized. You will have to change it to get it to do anything useful. It will run up on a Raduino but to use it in a project you will have to set project specific parameters.  These are obvious things like your IF, exact BFO frequencies, but also analogRead values ito make multiplexed pushbuttons work.   It is offered as a base for your further customisation. 
 
 If you take your copy forward for your particular project it will save you lots of time.  A number of radio makers have done this with success.
