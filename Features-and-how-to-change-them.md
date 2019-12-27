@@ -4,6 +4,7 @@ To make changes for your specific project, you may simply copy the code to your 
 # Wire-up push buttons and paddle 
 The circuit diagram for Summit Prowler 6 shows how to wire up the push buttons for VFO up/down, CW Keyer memory push buttons and the CW keyer paddle.  
 
+https://vk3hn.files.wordpress.com/2019/05/sp6-dk7ih-page2.pdf
 
 There are various ways to analogue multiplexing, all work by mapping the integer value (0..1023) returned by function analogRead() from one of the Arduino analog inputs connected to a voltage divider with push buttons to short out series resistors. Even if you use identical resistor values to that shown on my circuit diagram you will probably find that not all buttons work as expected, as the value returned is dependent on actual resistor values and the voltage (nominally 5 volts) at the top of the divider.  I have had problems when changing from a 240v desk power supply to batteries due to minor variations in the 5v reference, notwithstading the use of 7805 regulators.  
 
