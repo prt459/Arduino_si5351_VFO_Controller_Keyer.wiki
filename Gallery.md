@@ -2,7 +2,7 @@
 https://vk3hn.files.wordpress.com/2018/02/20180723_1948364256482436696982899.jpg?w=580 
 
 # Dual band G6LBQ BITX SSB CW hand-held transceiver 
-https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjNipi2zNTmAhV8xjgGHc-1BJwQjRx6BAgBEAQ&url=https%3A%2F%2Fvk3hn.wordpress.com%2Fsummit-prowlers%2F&psig=AOvVaw2MYOK0g4nUtRYsRX2EfPfi&ust=1577493731763164 
+https://vk3hn.files.wordpress.com/2018/05/20181012_1332102256785647551125217.jpg?w=580
 
 # 8 band base station SSB/CW transceiver (EI9GQ) by VK3HN
 https://www.google.com.au/url?sa=i&source=images&cd=&ved=2ahUKEwjkvs6lzdTmAhWf4jgGHW1NAz0QjRx6BAgBEAQ&url=https%3A%2F%2Fvk3hn.wordpress.com%2F2018%2F08%2F21%2Fscratch-built-8-band-hf-6m-transceiver-ei9gq-part-1-receiver%2F&psig=AOvVaw1r6L6ncjlGlibLfc_ff5Hw&ust=1577494013906640
