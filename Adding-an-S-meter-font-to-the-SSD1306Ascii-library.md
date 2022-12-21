@@ -8,4 +8,8 @@ Download the s-meter font header filer (.h) and move it to the **libraries\SSD13
 Edit the file **SSD1306Ascii_fonts.h** and add in **#include "s-meter10x15.h"**
 
 The font can now be selected using the library's **setFont()** function.  The characters have ordinal values 1 to 8.  To an s-meter character to the OLED use **oled.print((char)n);**  where n is 1 to 8 inclusive.  
+
+#Alternative and simpler solution
+SP9LVZ Piotr simply copied and pasted the S_meter font header code into the main VFO_Controller script.  As the file contains only structs which prpvide information for the compiler it should not add to the binary code size, so this seems like a simpler solution. I'm yet to try it, if you do, let me know. 
+
    
