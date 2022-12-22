@@ -19,6 +19,8 @@ https://vk3hn.files.wordpress.com/2019/04/20190426_222730.jpg?w=580
 
 # 40m CW transceiver for mobile use by Jerry W0PWE 
 
+# Homebrew 60m monobander by Hubert F6DUK
+https://vk3hn.files.wordpress.com/2020/04/20200404_155622.jpg?w=1024
 
 # G6LBQ SSB transceiver by Glenn VK3PE 
 https://www.google.com.au/url?sa=i&source=images&cd=&ved=2ahUKEwjRh_rHzdTmAhXGxzgGHcxpAUoQjRx6BAgBEAQ&url=http%3A%2F%2Fwww.carnut.info%2FHF_RIG_Homebrew%2FHOMEBREW_HF_HAM_RIG.htm&psig=AOvVaw2I4q22NcxgKtqJgJlWwS7l&ust=1577494068170916
