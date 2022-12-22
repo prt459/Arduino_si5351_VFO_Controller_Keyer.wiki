@@ -1,6 +1,18 @@
 # Six band portable QRP SSB CW transceiver by VK3HN 
 https://vk3hn.files.wordpress.com/2018/02/20180723_1948364256482436696982899.jpg?w=580 
 
+#  Universal VFO controller module bt VK3HN
+https://youtu.be/H8xdzy6fj5U
+
+# 40m AM 100W Transmitter by VK3HN
+https://youtu.be/VKdUxNaom14
+
+# 28 & 144MHz QRP SSB transceiver by VK3HN
+https://youtu.be/n1EUpApCsQY
+
+# 160 & 80m 200W AM Transmitter by VK3HN
+https://youtu.be/d7nvCza9kEA
+
 # Dual band G6LBQ BITX SSB CW hand-held transceiver 
 https://vk3hn.files.wordpress.com/2018/05/20181012_1332102256785647551125217.jpg?w=580
 
