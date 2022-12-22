@@ -23,6 +23,9 @@ https://vk3hn.files.wordpress.com/2019/04/20190426_222730.jpg?w=580
 # G6LBQ SSB transceiver by Glenn VK3PE 
 https://www.google.com.au/url?sa=i&source=images&cd=&ved=2ahUKEwjRh_rHzdTmAhXGxzgGHcxpAUoQjRx6BAgBEAQ&url=http%3A%2F%2Fwww.carnut.info%2FHF_RIG_Homebrew%2FHOMEBREW_HF_HAM_RIG.htm&psig=AOvVaw2I4q22NcxgKtqJgJlWwS7l&ust=1577494068170916
 
+# External digital VFO for the Yaesu FL/FR-50 twins by Steve G4ALG
+https://vk3hn.files.wordpress.com/2022/10/fl_fr50b.jpg
+
 # VFO for a multiband QRP SSB transceiver project by Piotr SP9LVZ 
 https://vk3hn.files.wordpress.com/2022/12/oled-uruchomioniy.jpg
 
