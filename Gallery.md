@@ -14,9 +14,6 @@ https://vk3hn.files.wordpress.com/2019/04/20190426_222730.jpg?w=580
 https://vk3hn.files.wordpress.com/2020/03/rdscn0660.jpg
 
 
-# Multiband CW transceiver by Jerry W0PWE
-
-
 # 40m CW transceiver for mobile use by Jerry W0PWE 
 https://vk3hn.files.wordpress.com/2020/03/40mrig_int4r.jpeg
 
